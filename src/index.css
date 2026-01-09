@@ -1,0 +1,187 @@
+/*body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+.app {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+//Form 
+
+form div {
+  margin-bottom: 12px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  padding: 8px 12px;
+  background-color: #0481efb3;
+  text-decoration-color: black;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: #d2deec;
+  cursor: not-allowed;
+}
+
+// Notes 
+
+.note {
+  border: 1px solid #ddd;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+.note h3 {
+  margin: 0 0 6px 0;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+*/
+
+
+/* Global reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #1e1e1e; /* dark gray */
+  color: #000;
+}
+
+/* Main app container */
+.app {
+  max-width: 600px;
+  margin: 40px auto;
+  background-color: #ffffff; /* white card */
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* Form styling */
+form {
+  margin-bottom: 20px;
+}
+
+form div {
+  margin-bottom: 12px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* Submit button */
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 4px;
+  background-color: #333;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+/* Error message */
+.error {
+  color: #d32f2f;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+/* Note item styling */
+.note {
+  border: 1px solid #edcbcb;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 12px;
+  background-color: #e0d7bd88;
+}
+
+/* Note title */
+.note h3 {
+  margin: 0 0 6px 0;
+  color: #1a73e8; /* blue title */
+}
+
+/* Note description */
+.note p {
+  margin: 0 0 10px 0;
+  color: #555; /* softer gray */
+}
+
+/* Delete button */
+.note button {
+  background-color: #e53935;
+  color: #fff;
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 4px;
+}
+
+.note button:hover {
+  opacity: 0.9;
+}
+
